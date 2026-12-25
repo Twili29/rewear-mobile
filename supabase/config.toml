@@ -1,0 +1,11 @@
+# Supabase Edge Functions configuration
+# Gateway JWT verification is disabled because each Edge Function verifies the
+# logged-in user's JWT directly via `auth.getUser(jwt)` using SUPABASE_PUBLISHABLE_KEYS.
+# This ensures logged-in users can call every function seamlessly with both new
+# `sb_publishable_` / `sb_secret_` API keys and asymmetric (ES256/RS256) JWT signing keys.
+
+[functions.process-demo-payment]
+verify_jwt = false
+
+[functions.demo-seller-reply]
+verify_jwt = false

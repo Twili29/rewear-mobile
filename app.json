@@ -1,0 +1,59 @@
+{
+  "expo": {
+    "name": "ReWear",
+    "slug": "rewear",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#F7FAFF"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.rewear.marketplace",
+      "infoPlist": {
+        "NSCameraUsageDescription": "Take clear photos of your item's front, back, label, and any flaws.",
+        "NSPhotoLibraryUsageDescription": "Choose photos of your pre-owned item to list on ReWear."
+      }
+    },
+    "android": {
+      "package": "com.rewear.marketplace",
+      "adaptiveIcon": {
+        "backgroundColor": "#A9CBF0",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "softwareKeyboardLayoutMode": "resize",
+      "predictiveBackGestureEnabled": false,
+      "permissions": [
+        "android.permission.RECORD_AUDIO"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-font",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "ReWear uses your photo library so you can upload item photos when selling.",
+          "cameraPermission": "ReWear uses your camera so you can photograph your item's front, back, label, and flaws."
+        }
+      ],
+      "expo-splash-screen",
+      "expo-image"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "ad386bcc-e05d-462e-8f39-6dfc354a9a6d"
+      }
+    },
+    "owner": "twiliii"
+  }
+}
